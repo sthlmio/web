@@ -5,7 +5,7 @@
   "main": "index.js",
   "license": "MIT",
   "engines": {
-    "node": ">=26.13.1"
+    "node": ">=26.15.0"
   },
   "author": {
     "name": "Fredrik Lack",
@@ -24,17 +24,17 @@
   },
   "dependencies": {
     "gray-matter": "4.0.3",
-    "highlight.js": "11.12.0",
+    "highlight.js": "11.13.0",
     "isomorphic-unfetch": "4.0.2",
-    "js-yaml": "5.5.0",
-    "marked": "18.2.0",
-    "next": "16.4.6",
+    "js-yaml": "5.6.0",
+    "marked": "18.4.2",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "prettier": "3.10.1",
-    "sharp": "0.35.5"
+    "prettier": "3.10.3",
+    "sharp": "0.35.6"
   },
   "overrides": {
     "argparse": "2.0.1"

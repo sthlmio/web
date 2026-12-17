@@ -1,4 +1,4 @@
-FROM node:26.13.1-alpine AS builder
+FROM node:26.15.0-alpine AS builder
 
 USER node
 
@@ -14,7 +14,7 @@ COPY --chown=node:node . /home/node/web
 
 RUN npm run build
 
-FROM nginx:1.30.6-alpine
+FROM nginx:1.30.9-alpine
 COPY --from=builder /home/node/web/out /var/www
 COPY nginx.conf /etc/nginx/nginx.conf
 
